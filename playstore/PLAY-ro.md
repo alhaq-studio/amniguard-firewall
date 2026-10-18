@@ -63,6 +63,6 @@ AmniGuard folosește API-ul VpnService din Android exclusiv pentru a crea un fil
 SUPORT ȘI OPEN SOURCE
 --------------------------------------------------
 
-Dezvoltat de Alhaq Initiative ca parte a ecosistemului Amn.
+Dezvoltat de Alhaq Initiative ca parte a ecosistemului Amni.
 Cod sursă: <https://github.com/alhaq-studio/amniguard-firewall>
 Suport: <support@alhaq.uk>

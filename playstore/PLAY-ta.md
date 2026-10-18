@@ -63,6 +63,6 @@ AmniGuard உங்கள் சாதனத்தில் உள்ளூர�
 ஆதரவு மற்றும் ஓபன் சோர்ஸ்
 --------------------------------------------------
 
-Amn சூழல் அமைப்பின் கீழ் Alhaq Initiative ஆல் உருவாக்கப்பட்டது.
+Amni சூழல் அமைப்பின் கீழ் Alhaq Initiative ஆல் உருவாக்கப்பட்டது.
 மூலக் குறியீடு: <https://github.com/alhaq-studio/amniguard-firewall>
 உதவி: <support@alhaq.uk>

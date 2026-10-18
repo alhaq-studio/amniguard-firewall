@@ -63,6 +63,6 @@ AmniGuard menggunakan API VpnService Android semata-mata sebagai filter loopback
 DUKUNGAN & OPEN SOURCE
 --------------------------------------------------
 
-Dikembangkan oleh Alhaq Initiative sebagai bagian dari ekosistem Amn.
+Dikembangkan oleh Alhaq Initiative sebagai bagian dari ekosistem Amni.
 Kode Sumber: <https://github.com/alhaq-studio/amniguard-firewall>
 Dukungan: <support@alhaq.uk>

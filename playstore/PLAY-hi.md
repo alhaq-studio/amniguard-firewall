@@ -63,6 +63,6 @@ AmniGuard एंड्रॉयड VpnService API का उपयोग के�
 समर्थन और ओपन सोर्स
 --------------------------------------------------
 
-Amn इकोसिस्टम के तहत Alhaq Initiative द्वारा विकसित।
+Amni इकोसिस्टम के तहत Alhaq Initiative द्वारा विकसित।
 सोर्स कोड: <https://github.com/alhaq-studio/amniguard-firewall>
 सहायता: <support@alhaq.uk>

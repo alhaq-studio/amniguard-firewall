@@ -63,6 +63,6 @@ AmniGuard اینڈرائیڈ VpnService API کو صرف آپ کے ڈیوائس �
 سپورٹ اور اوپن سورس
 --------------------------------------------------
 
-Amn ایکو سسٹم کے تحت Alhaq Initiative کی جانب سے تیار کردہ۔
+Amni ایکو سسٹم کے تحت Alhaq Initiative کی جانب سے تیار کردہ۔
 سورس کوڈ: <https://github.com/alhaq-studio/amniguard-firewall>
 مدد و رابطہ: <support@alhaq.uk>

@@ -63,6 +63,6 @@ AmniGuard verwendet die Android VpnService-API ausschließlich als lokale Loopba
 SUPPORT & OPEN SOURCE
 --------------------------------------------------
 
-Entwickelt von Alhaq Initiative als Teil des Amn-Ökosystems.
+Entwickelt von Alhaq Initiative als Teil des Amni-Ökosystems.
 Quellcode: <https://github.com/alhaq-studio/amniguard-firewall>
 Support: <support@alhaq.uk>

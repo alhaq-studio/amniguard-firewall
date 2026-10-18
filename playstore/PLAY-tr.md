@@ -63,6 +63,6 @@ AmniGuard, Android VpnService API'sini yalnızca cihazınızda yerel bir geri d�
 DESTEK VE AÇIK KAYNAK
 --------------------------------------------------
 
-Amn ekosisteminin bir parçası olarak Alhaq Initiative tarafından geliştirilmiştir.
+Amni ekosisteminin bir parçası olarak Alhaq Initiative tarafından geliştirilmiştir.
 Kaynak Kodu: <https://github.com/alhaq-studio/amniguard-firewall>
 Destek: <support@alhaq.uk>

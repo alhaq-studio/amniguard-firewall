@@ -63,6 +63,6 @@ AmniGuard использует API VpnService исключительно для 
 ПОДДЕРЖКА И OPEN SOURCE
 --------------------------------------------------
 
-Разработано Alhaq Initiative в рамках экосистемы Amn.
+Разработано Alhaq Initiative в рамках экосистемы Amni.
 Исходный код: <https://github.com/alhaq-studio/amniguard-firewall>
 Поддержка: <support@alhaq.uk>

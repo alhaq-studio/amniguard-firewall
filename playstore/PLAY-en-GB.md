@@ -56,6 +56,6 @@ AmniGuard utilises Android's VpnService API solely to route your network traffic
 SUPPORT & OPEN SOURCE
 --------------------------------------------------
 
-Developed by Alhaq Initiative as part of the Amn Ecosystem.
+Developed by Alhaq Initiative as part of the Amni Ecosystem.
 Source Code: <https://github.com/alhaq-studio/amniguard-firewall>
 Support: <support@alhaq.uk>
